@@ -1,3 +1,50 @@
+const CREDITS = [
+  {
+    role: 'Criação, coordenação e Fotografia',
+    names: 'Yasmin Alves',
+  },
+  {
+    role: 'Pesquisa',
+    names: 'Yasmin Alves e Isabela do Lago',
+  },
+  {
+    role: 'Produção',
+    names: 'Yasmin Alves',
+  },
+  {
+    role: 'Assistente de Produção',
+    names: 'Luanda Mulambo',
+  },
+  {
+    role: 'Direção de Arte e figurino',
+    names: 'Akha Rubi',
+  },
+  {
+    role: 'Direção Criativa',
+    names: 'Yasmin Alves e Akha Rubi',
+  },
+  {
+    role: 'Fotografia Still',
+    names: 'Miller e Rodolfo Mendonça',
+  },
+  {
+    role: 'Iluminação',
+    names: 'Rodolfo Mendonça',
+  },
+  {
+    role: 'Design',
+    names: 'Filipe Almeida',
+  },
+  {
+    role: 'Desenvolvimento Web',
+    names: 'Larissa Carvalho e iwalab.site',
+  },
+  {
+    role: 'Assessoria de Imprensa',
+    names: 'Dani Franco',
+  },
+]
+
 export default function TechnicalSheet() {
   return (
     <div className="min-h-screen py-16 px-4 md:px-8 lg:px-16">
@@ -10,56 +57,20 @@ export default function TechnicalSheet() {
             </h2>
           </div>
           <h1 className="text-5xl md:text-6xl font-bold font-display">
-            <span className="text-white">Ficha </span>
-            <span className="text-info">Tecnica</span>
+            <span className="text-white">Equipe </span>
+            <span className="text-info">Técnica</span>
           </h1>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-16">
-          <div className="flex flex-col gap-6">
-            <div>
+          {CREDITS.map((credit) => (
+            <div key={credit.role}>
               <h3 className="text-warning uppercase text-sm font-semibold tracking-wider mb-2">
-                IDEALIZACAO E COORDENACAO
+                {credit.role}
               </h3>
-              <p className="text-white text-lg">Yasmin Alves</p>
+              <p className="text-white text-lg">{credit.names}</p>
             </div>
-            <div>
-              <h3 className="text-warning uppercase text-sm font-semibold tracking-wider mb-2">
-                PRODUCAO EXECUTIVA
-              </h3>
-              <p className="text-white text-lg">Yasmin Alves</p>
-            </div>
-          </div>
-
-          <div className="flex flex-col gap-6">
-            <div>
-              <h3 className="text-warning uppercase text-sm font-semibold tracking-wider mb-2">
-                FOTOGRAFIA E AUDIOVISUAL
-              </h3>
-              <p className="text-white text-lg">Yasmin Alves</p>
-            </div>
-            <div>
-              <h3 className="text-warning uppercase text-sm font-semibold tracking-wider mb-2">
-                IDENTIDADE VISUAL
-              </h3>
-              <p className="text-white text-lg">Filipe Almeida</p>
-            </div>
-          </div>
-
-          <div className="flex flex-col gap-6">
-            <div>
-              <h3 className="text-warning uppercase text-sm font-semibold tracking-wider mb-2">
-                PESQUISA E CURADORIA
-              </h3>
-              <p className="text-white text-lg">Yasmin Alves</p>
-            </div>
-            <div>
-              <h3 className="text-warning uppercase text-sm font-semibold tracking-wider mb-2">
-                DESENVOLVIMENTO WEB
-              </h3>
-              <p className="text-white text-lg">iwallab.site</p>
-            </div>
-          </div>
+          ))}
         </div>
 
         <div className="mt-16 pt-8 border-t border-white/20">
@@ -76,5 +87,5 @@ export default function TechnicalSheet() {
         </div>
       </div>
     </div>
-  );
+  )
 }

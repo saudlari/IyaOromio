@@ -1,6 +1,7 @@
 import { useParams } from 'react-router-dom'
 import BackToMapButton from '../buttons/BackToMapButton'
 import { WOMEN_MARKERS } from '../data/women'
+import { cldUrl } from '../utils/cloudinary'
 
 function TagBadge({ tag }) {
   return (
@@ -44,7 +45,7 @@ export default function WomanProfile() {
                 className="w-full h-full bg-cover bg-center transition-all duration-500"
                 style={{
                   backgroundImage: woman.imageUrl
-                    ? `url(${woman.imageUrl})`
+                    ? `url(${cldUrl(woman.imageUrl, { width: 800, height: 1067 })})`
                     : undefined,
                   backgroundColor: !woman.imageUrl ? 'var(--color-base-300)' : undefined,
                 }}
@@ -139,7 +140,7 @@ export default function WomanProfile() {
                 >
                   <div
                     className="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                    style={{ backgroundImage: `url(${item.imageUrl})` }}
+                    style={{ backgroundImage: `url(${cldUrl(item.imageUrl, { width: 600, height: 600 })})` }}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-base-100/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
                     <p className="text-base-content font-bold border-l-4 border-primary pl-2">{item.caption}</p>

@@ -1,9 +1,8 @@
 import { MapContainer, TileLayer, Marker, Popup } from 'react-leaflet'
 import 'leaflet/dist/leaflet.css'
-import SeeFactsheetButton from '../buttons/SeeFactsheetButton'
 import ExploreMapButton from '../buttons/ExploreMapButton'
+import WomanMapPopup from '../components/WomanMapPopup'
 import { WOMEN_MARKERS } from '../data/women'
-import MermaidImage from '../assets/Mermaid.webp'
 import { markerIcon } from '../utils/mapMarkerIcon'
 
 const DEFAULT_CENTER = [-1.4558, -48.4902] 
@@ -43,16 +42,7 @@ export default function Map({ embedded = false, embedOnlyMap = false, mapHeight 
             icon={markerIcon}
           >
             <Popup>
-              <div className="space-y-2 max-w-xs bg-white text-neutral-800 rounded p-1">
-                <img
-                  src={MermaidImage}
-                  alt={woman.name}
-                  className="w-full h-32 object-cover rounded-md mb-2"
-                />
-                <h3 className="font-semibold">{woman.name}</h3>
-                <p className="text-sm">{woman.shortDescription}</p>
-                <SeeFactsheetButton to={`/women/${woman.id}`} />
-              </div>
+              <WomanMapPopup woman={woman} />
             </Popup>
           </Marker>
         ))}

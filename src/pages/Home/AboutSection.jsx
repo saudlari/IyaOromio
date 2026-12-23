@@ -1,4 +1,5 @@
 import LearnMoreButton from '../../buttons/LearnMoreButton'
+import { cldUrl } from '../../utils/cloudinary'
 
 export default function AboutSection() {
   return (
@@ -8,25 +9,23 @@ export default function AboutSection() {
           <div className="hero-content flex-col lg:flex-row lg:items-stretch gap-8 p-8 lg:p-12">
             <figure className="flex-shrink-0">
               <img
-                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5EppufXWmdvszk-pi6Y4uk1k7sCBWxbCOww&s"
+                src={cldUrl('TEAM')}
                 alt="Sobre o projeto"
                 className="max-w-lg w-full lg:w-auto rounded-xl object-cover shadow-lg"
               />
             </figure>
             <div className="card-body flex flex-col justify-between p-0 lg:pl-4">
-              <h1 className="text-5xl font-bold font-display text-base-content">
+              <h1 className="text-5xl font-bold font-display text-base-contsent">
                 Sobre <span className="text-secondary">o projeto</span>
               </h1>
               <p className="py-6 text-base-content/90">
-                O projeto Iyá Oromiô nasce da necessidade urgente de documentar e
-                acelerar a salvaguarda das tradições de matriz africana em Belém
-                do Pará. Através de um mapeamento sensível, buscamos dar
-                visibilidade às vozes que sustentam o axé na Amazônia. Nosso foco
-                central está no protagonismo das mulheres de axé, lideranças
-                espirituais e comunitárias que atuam como guardiãs da memória, da
-                biodiversidade e da resistência cultural. Nesta fase inicial,
-                apresentamos cinco trajetórias potenciais que sintetizam a
-                diversidade e a força do território paraense.
+              “Iyá Oromiô: Mulheres de Axé” é um projeto de pesquisa em Artes Visuais 
+              dedicado às trajetórias de vida de mulheres que exercem papéis de liderança
+             e ocupam importantes cargos nas religiões de matriz africana na Região Metropolitana de Belém. 
+             Por meio do mapeamento, pesquisa biográfica e de ensaios fotográficos, o projeto busca registrar, valorizar e dar visibilidade às suas histórias, experiências, ancestralidades e contribuições para a preservação dos saberes e das tradições afro-religiosas.
+             <br />
+             <br />
+             A pesquisa se insere no contexto da diversidade cultural e religiosa da região amazônica, onde a presença de terreiros de matriz africana é marcante. O projeto busca resgatar a memória e a identidade das mulheres que, ao longo dos séculos, foram protagonistas da cultura afro-brasileira, contribuindo para a manutenção e difusão dos saberes e das tradições.
               </p>
               <div className="card-actions w-fit pt-2">
                 <LearnMoreButton />

@@ -16,13 +16,13 @@ export default function Header() {
                             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
                             <li><Link to="/">Inicio</Link></li>
                             <li>
-                                <Link to="/sobre">Sobre o projeto</Link>
+                                <Link to="/about">Sobre o projeto</Link>
                                 <ul className="p-2">
-                                    <li><Link to="/sobre">O projeto</Link></li>
-                                    <li><Link to="/equipe">A equipe</Link></li>
+                                    <li><Link to="/about">O projeto</Link></li>
+                                    <li><Link to="/team">A equipe</Link></li>
                                 </ul>
                             </li>
-                            <li><Link to="/contato">Contato</Link></li>
+                            <li><Link to="/contact">Contato</Link></li>
                         </ul>
                     </div>
                     <Button variant="ghost" className="text-xl" asLink to="/">
@@ -36,12 +36,12 @@ export default function Header() {
                             <details>
                                 <summary>Sobre o projeto</summary>
                                 <ul className="p-2 bg-base-100 w-40 z-1">
-                                    <li><Link to="/sobre">O projeto</Link></li>
-                                    <li><Link to="/equipe">A equipe</Link></li>
+                                    <li><Link to="/about">O projeto</Link></li>
+                                    <li><Link to="/team">A equipe</Link></li>
                                 </ul>
                             </details>
                         </li>
-                        <li><Link to="/contato">Contato</Link></li>
+                        <li><Link to="/contact">Contato</Link></li>
                     </ul>
                 </div>
                 <div className="navbar-end">

@@ -25,7 +25,7 @@ export default function Hero() {
 
         <img
           src={MermaidTail}
-          alt="Cauda da sereia"
+          alt="Mermaid Tail"
           className="w-full max-w-4xl h-auto z-0 animate-float"
         />
 
@@ -40,7 +40,7 @@ export default function Hero() {
 
         <img
           src={Mermaid}
-          alt="Corpo da sereia"
+          alt="Mermaid Body"
           className="w-full max-w-5xl h-auto z-0 animate-float"
           style={{ animationDelay: "1.5s" }}
         />
