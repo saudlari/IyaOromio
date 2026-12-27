@@ -1,7 +1,7 @@
 import { useParams } from 'react-router-dom'
-import BackToMapButton from '../buttons/BackToMapButton'
-import { WOMEN_MARKERS } from '../data/women'
-import { cldUrl } from '../utils/cloudinary'
+import BackToMapButton from '../../buttons/BackToMapButton'
+import { WOMEN_MARKERS } from '../../data/women'
+import { cldUrl } from '../../utils/cloudinary'
 
 function TagBadge({ tag }) {
   return (

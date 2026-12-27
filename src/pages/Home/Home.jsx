@@ -1,5 +1,5 @@
 import Hero from './Hero'
-import AboutSection from './AboutSection'
+import AboutSection from '../About/AboutSection'
 import WomanSection from './WomanSection'
 import TechnicalSheet from './TechnicalSheet'
 
