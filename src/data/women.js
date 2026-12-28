@@ -62,10 +62,10 @@ export const WOMEN_MARKERS = [
       { label: 'Liderança Feminina', icon: 'verified' },
     ],
     neighborhood: 'Canudos e Mosqueiro',
-    bio: 'Liderança espiritual há mais de 40 anos, Mãe Maria iniciou sua trajetória no Candomblé ainda criança, seguindo os passos de sua avó. Seu terreiro é um ponto de referência cultural e acolhimento para a comunidade de Belém.',
+    bio: 'Lucicléia de Oliveira Borges, 69 anos, é filha de Iansã, com Oxóssi como juntó e Ogum como terceiro orixá. Desde jovem via o que outras pessoas não viam e, com o apoio da mãe, buscou seu caminho espiritual. Passou pela Umbanda e pela Mina Nagô até ser feita no Candomblé Ketu por Pai Carlos de Iansã, na raiz do Gantois. Com banhos, ervas e oferendas, acolhe quem a procura e se define como "um clínico geral da espiritualidade". Para ela, o axé é sabedoria, força e, acima de tudo, humildade.',
     lifeStory: [
-      'Moradora do bairro de Val de Cães, em Belém do Pará, há cerca de 20 anos, Isabela de Fátima do Lago Vieira, a Isabela do Lago, está chegando a meio século de existência. Preparada na pena e maracá ainda recém-nascida, tem como chefes de sua croa seu Tupinambá e dona Jurema, trabalha muito com sua pombagira, dona Rosa Porteira, e é filha de Iansã. Na infância, aos 7 ou 8 anos, quase se afogou na praia do Paraíso e foi puxada para a beira por um senhor que hoje reconhece como o encantado seu Banzeiro Grande. Depois de um período em que negou sua origem e sua fé, Isabela retomou a espiritualidade, que passou a se expressar em sua arte. Em 2012, numa coletiva de mulheres criada por ela, apresentou a primeira de suas portas pintadas, símbolos de passagem, caminho e propósito. Na roda de conversa dessa exposição, surgiu a proposta do "Nós de Aruanda, artistas de Terreiro". Desde então, pinta também janelas, cadeiras e outros objetos de madeira, fibra viva que, para ela, prolonga e faz reviver a árvore, assim como ela própria revive. A lembrança da mão firme que a salvou orienta seu modo de acolher quem chega sem ar e sem destino. "Não é caridade, é a solidariedade de identificar e puxar uma pessoa do fundo para a superfície", afirma Isabela sobre o valor da ancestralidade.',
-    lifeStoryQuote: '"O Candomblé não é apenas religião, é modo de vida, é respeito à natureza e aos nossos ancestrais", costuma dizer Mãe Maria em suas palestras e rodas de conversa pela cidade.',
+      'Aos 14 anos, via pessoas que os outros não viam, mas era desacreditada e acabou se calando. Sua mãe a ajudou a buscar cuidado e orientação espiritual. Entre separações, dificuldades e a criação dos filhos, chegou a Belém vinda de Macapá. Durante muito tempo resistiu à espiritualidade e temia Seu Tranca Rua das Sete Encruzilhadas, guia que hoje reconhece como companheiro de toda a vida. Num momento em que ficou sem nada, ajoelhou-se e prometeu que, se sua vida tomasse rumo, se dedicaria ao axé e ajudaria quem batesse à sua porta. Sua caminhada passou pela Umbanda e por cerca de 30 anos na Mina Nagô, até ser feita no Candomblé Ketu por Pai Carlos de Iansã, na raiz do Gantois. Filha de Iansã, ela se define como "um clínico geral da espiritualidade" e se considera zeladora, com a humildade e a escuta como base do cuidado.'],
+    lifeStoryQuote: '"O axé não é riqueza, o axé é sabedoria, é força, é humildade"',
       gallery: [
         { imageUrl: 'MAE_LUCI_1', caption: 'Mae Luci foto 1' },
         { imageUrl: 'MAE_LUCI_2', caption: 'Mae Luci foto 2' },
@@ -80,9 +80,9 @@ export const WOMEN_MARKERS = [
         { imageUrl: 'MAE_LUCI_11', caption: 'Mae Luci foto 11' },
         { imageUrl: 'MAE_LUCI_12', caption: 'Mae Luci foto 12' },
     ],
-    phrases: ['Meu guia, meu chefe da minha croa é seu Tupinambá e dona Jurema e também trabalho muito com a dona Rosa Porteira minha pombo gira, meu orixá é Iansã',
-              'Meu nome é Isabela de Fátima do Lago Vieira, Isabela do Lago, eu vivo aqui no bairro Val de Cães, eu já vivo aqui nesse bairro há cerca de 20 anos, na cidade de Belém do Pará',
-              'estou chegando a meio século de existência, a minha idade de nascimento e cronológica é a mesma idade que eu tenho de preparada na pena e maracá',
+    phrases: ['Eu me considero Zeladora, eu zelo pelo aquilo que me protege.',
+              'Você primeiro tem que escutar o filho pra depois poder falar.',
+              'Sem Exu a gente não caminha'
     ],
   },
 ];
