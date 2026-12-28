@@ -18,7 +18,7 @@ export default function InterviewPage() {
         relative="path"
         className="btn btn-primary mb-8"
       >
-        Back to profile
+        Voltar ao perfil
       </Link>
 
       <Interview

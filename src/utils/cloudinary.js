@@ -14,3 +14,10 @@ export function cldUrl(publicId, { width, height, crop = 'fill' } = {}) {
 
   return `https://res.cloudinary.com/${CLOUD_NAME}/image/upload/${transforms}/${publicId}`
 }
+
+export function cldAudioUrl(publicId) {
+  if (!publicId) return null
+  if (publicId.startsWith('http')) return publicId
+
+  return `https://res.cloudinary.com/${CLOUD_NAME}/video/upload/${publicId}`
+}

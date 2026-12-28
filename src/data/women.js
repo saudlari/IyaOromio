@@ -77,6 +77,10 @@ export const WOMEN_MARKERS = [
     lifeStoryQuote:
       '"O axé não é riqueza, o axé é sabedoria, é força, é humildade"',
     interview: LuciInterview,
+    audio: {
+      publicId: "v1798473098/ENTREVISTA_M%C3%83E_LUCI_01._FIINALmp3.mp3",
+      title: "Escutar entrevista com Mãe Luci",
+    },
     gallery: [
       { imageUrl: "MAE_LUCI_1", caption: "Mae Luci foto 1" },
       { imageUrl: "MAE_LUCI_2", caption: "Mae Luci foto 2" },
