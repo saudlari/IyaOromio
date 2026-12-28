@@ -29,12 +29,12 @@ export default function Hero() {
           className="w-full max-w-4xl h-auto z-0 animate-float"
         />
 
-        <div className="w-full max-w-5xl">
+        <div className="w-full max-w-2xl">
           <Map embedded embedOnlyMap mapHeight="50vh" />
         </div>
 
         <div className="flex flex-row gap-4 items-center justify-center">
-          <ExploreMapButton /> {/* 5. Corpo da sereia */}
+          <ExploreMapButton />
           <LearnMoreButton />
         </div>
 

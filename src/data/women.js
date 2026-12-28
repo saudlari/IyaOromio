@@ -1,4 +1,5 @@
 export const WOMEN_MARKERS = [
+  
   {
     id: 'mametu-nvula',
     name: 'Mametu Nvula',
@@ -10,8 +11,6 @@ export const WOMEN_MARKERS = [
       { label: 'Brasilia/Outeiro', icon: 'location' },
       { label: 'Etnia Bantu', icon: 'verified' },
     ],
-    initiationYear: '1985',
-    orixa: 'Oxum',
     neighborhood: 'Brasilia/Outeiro',
     bio: 'Mãe Severina herdou o axé da família e há décadas mantém o Ilê Axé Omí Oodé, às margens do igarapé, onde realiza festas para Oxum e acolhe a comunidade. Conhecida pela força do seu canto e pela medicina das ervas.',
   },
@@ -26,8 +25,6 @@ export const WOMEN_MARKERS = [
       { label: 'Icoaraci', icon: 'location' },
       { label: 'Performer', icon: 'verified' },
     ],
-    initiationYear: '1992',
-    orixa: 'Iansã',
     neighborhood: 'Icoaraci',
     bio: 'À frente do terreiro Casa de Iansã, Mãe Célia articula ações contra a intolerância religiosa e promove rodas de conversa sobre identidade e axé. Sua liderança fortalece as mulheres nos terreiros de Belém.',
     lifeStory: [
@@ -56,24 +53,36 @@ export const WOMEN_MARKERS = [
     id: 'mae-luci',
     name: 'Mãe Luci',
     shortDescription: 'Mãe de santo do Candomblé Ketu, com mais de 30 anos de trajetória religiosa, residente no bairro do Canudos e Mosqueiro',
-    position: { lat: -1.4518, lng: -48.4605 },
+    position: [{ label: 'Canudos', lat: -1.4518, lng: -48.4605}, 
+               {label: 'Mosqueiro', lat:  -1.1000, lng: -48.4000 }],
     imageUrl: 'MAE_LUCI_1',
     tags: [
       { label: 'Candomblé Ketu', icon: 'temple' },
       { label: 'Bairro de Canudos', icon: 'location' },
       { label: 'Liderança Feminina', icon: 'verified' },
     ],
-    initiationYear: '1978',
-    orixa: 'Xangô',
     neighborhood: 'Canudos e Mosqueiro',
     bio: 'Liderança espiritual há mais de 40 anos, Mãe Maria iniciou sua trajetória no Candomblé ainda criança, seguindo os passos de sua avó. Seu terreiro é um ponto de referência cultural e acolhimento para a comunidade de Belém.',
     lifeStory: [
-      'Nascida em Belém do Pará, Maria da Conceição Silva, conhecida carinhosamente como Mãe Maria de Xangô, dedica sua vida à preservação das tradições de matriz africana na região amazônica. O terreiro Ilê Axé Oba Aganjú, que comanda desde o final da década de 80, tornou-se não apenas um espaço sagrado de fé, mas um verdadeiro ponto de cultura e resistência.',
-      'Sua liderança é marcada pela defesa intransigente dos direitos das mulheres negras e pelo combate à intolerância religiosa. Através de projetos sociais desenvolvidos no bairro do Marco, ela oferece oficinas de percussão, dança afro e culinária ancestral para jovens da periferia, garantindo que o axé pulse forte nas novas gerações.',
-    ],
+      'Moradora do bairro de Val de Cães, em Belém do Pará, há cerca de 20 anos, Isabela de Fátima do Lago Vieira, a Isabela do Lago, está chegando a meio século de existência. Preparada na pena e maracá ainda recém-nascida, tem como chefes de sua croa seu Tupinambá e dona Jurema, trabalha muito com sua pombagira, dona Rosa Porteira, e é filha de Iansã. Na infância, aos 7 ou 8 anos, quase se afogou na praia do Paraíso e foi puxada para a beira por um senhor que hoje reconhece como o encantado seu Banzeiro Grande. Depois de um período em que negou sua origem e sua fé, Isabela retomou a espiritualidade, que passou a se expressar em sua arte. Em 2012, numa coletiva de mulheres criada por ela, apresentou a primeira de suas portas pintadas, símbolos de passagem, caminho e propósito. Na roda de conversa dessa exposição, surgiu a proposta do "Nós de Aruanda, artistas de Terreiro". Desde então, pinta também janelas, cadeiras e outros objetos de madeira, fibra viva que, para ela, prolonga e faz reviver a árvore, assim como ela própria revive. A lembrança da mão firme que a salvou orienta seu modo de acolher quem chega sem ar e sem destino. "Não é caridade, é a solidariedade de identificar e puxar uma pessoa do fundo para a superfície", afirma Isabela sobre o valor da ancestralidade.',
     lifeStoryQuote: '"O Candomblé não é apenas religião, é modo de vida, é respeito à natureza e aos nossos ancestrais", costuma dizer Mãe Maria em suas palestras e rodas de conversa pela cidade.',
-    gallery: [
-      { imageUrl: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDZFgFeAfGlVr7AxLovAHwIyyd_zNmQKuoOR3JWNOjLtMSrMbjShzNE406SPzltmR_Jd2ahNDW-oaSsfwg80XK6Qkh5Rp3o3Bm2fnjfmZ9SGxyl8bI68698Q1i7XPlWTfUgq96pTKjcrIotVo-QKJFe6zrFnqXSs9g_EgcYbndJcAaHMfQgq6slOPx_EXgznHrR-B3N4mWOHJDtSu4UkHsav3oIKd_f9GqnQ5mW4eqFExtUDyugUbwuOEm69u6Q3zlpRlFwGebBWuo', caption: 'Toque de Tambor' },
+      gallery: [
+        { imageUrl: 'MAE_LUCI_1', caption: 'Mae Luci foto 1' },
+        { imageUrl: 'MAE_LUCI_2', caption: 'Mae Luci foto 2' },
+        { imageUrl: 'MAE_LUCI_3', caption: 'Mae Luci foto 3' },       
+        { imageUrl: 'MAE_LUCI_4', caption: 'Mae Luci foto 4' },
+        { imageUrl: 'MAE_LUCI_5', caption: 'Mae Luci foto 5' },
+        { imageUrl: 'MAE_LUCI_6', caption: 'Mae Luci foto 6' },
+        { imageUrl: 'MAE_LUCI_7', caption: 'Mae Luci foto 7' },
+        { imageUrl: 'MAE_LUCI_8', caption: 'Mae Luci foto 8' },
+        { imageUrl: 'MAE_LUCI_9', caption: 'Mae Luci foto 9' },
+        { imageUrl: 'MAE_LUCI_10', caption: 'Mae Luci foto 10' },
+        { imageUrl: 'MAE_LUCI_11', caption: 'Mae Luci foto 11' },
+        { imageUrl: 'MAE_LUCI_12', caption: 'Mae Luci foto 12' },
+    ],
+    phrases: ['Meu guia, meu chefe da minha croa é seu Tupinambá e dona Jurema e também trabalho muito com a dona Rosa Porteira minha pombo gira, meu orixá é Iansã',
+              'Meu nome é Isabela de Fátima do Lago Vieira, Isabela do Lago, eu vivo aqui no bairro Val de Cães, eu já vivo aqui nesse bairro há cerca de 20 anos, na cidade de Belém do Pará',
+              'estou chegando a meio século de existência, a minha idade de nascimento e cronológica é a mesma idade que eu tenho de preparada na pena e maracá',
     ],
   },
 ];

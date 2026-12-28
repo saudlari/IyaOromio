@@ -6,7 +6,7 @@ export function cldUrl(publicId, { width, height, crop = 'fill' } = {}) {
 
   const transforms = [
     'f_auto',
-    'q_auto',
+    'q_auto:eco',
     width && `w_${width}`,
     height && `h_${height}`,
     (width || height) && `c_${crop}`,

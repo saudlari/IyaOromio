@@ -2,6 +2,7 @@ import { useParams } from 'react-router-dom'
 import BackToMapButton from '../../buttons/BackToMapButton'
 import { WOMEN_MARKERS } from '../../data/women'
 import { cldUrl } from '../../utils/cloudinary'
+import GalleryGrid from '../../components/Gallery'
 
 function TagBadge({ tag }) {
   return (
@@ -80,18 +81,6 @@ export default function WomanProfile() {
             )}
             {(woman.initiationYear || woman.orixa || woman.city) && (
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-4 pt-6 border-t border-base-content/10">
-                {woman.initiationYear && (
-                  <div>
-                    <p className="text-xs text-primary font-bold uppercase tracking-widest mb-1">Iniciação</p>
-                    <p className="text-base font-semibold text-base-content">{woman.initiationYear}</p>
-                  </div>
-                )}
-                {woman.orixa && (
-                  <div>
-                    <p className="text-xs text-primary font-bold uppercase tracking-widest mb-1">Orixá</p>
-                    <p className="text-base font-semibold text-base-content">{woman.orixa}</p>
-                  </div>
-                )}
                 {woman.city && (
                   <div>
                     <p className="text-xs text-primary font-bold uppercase tracking-widest mb-1">Cidade</p>
@@ -132,22 +121,8 @@ export default function WomanProfile() {
             <div className="flex items-center justify-between mb-6 px-2 border-b border-base-content/10 pb-4">
               <h3 className="text-2xl font-bold font-display text-base-content">Galeria</h3>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-              {woman.gallery.map((item, i) => (
-                <div
-                  key={i}
-                  className="group relative aspect-square overflow-hidden rounded-xl bg-base-100 cursor-pointer border-4 border-base-content/10 hover:border-primary/50 transition-colors duration-300"
-                >
-                  <div
-                    className="w-full h-full bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
-                    style={{ backgroundImage: `url(${cldUrl(item.imageUrl, { width: 600, height: 600 })})` }}
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-base-100/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-4">
-                    <p className="text-base-content font-bold border-l-4 border-primary pl-2">{item.caption}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
+           
+              <GalleryGrid images={woman.gallery} phrases={woman.phrases} />
           </section>
         )}
 
