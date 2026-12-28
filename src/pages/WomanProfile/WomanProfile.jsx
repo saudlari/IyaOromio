@@ -3,6 +3,8 @@ import BackToMapButton from '../../buttons/BackToMapButton'
 import { WOMEN_MARKERS } from '../../data/women'
 import { cldUrl } from '../../utils/cloudinary'
 import GalleryGrid from '../../components/Gallery'
+import InterviewButton from '../../buttons/InterviewButton'
+import AudioButton from '../../buttons/AudioButton'
 
 function TagBadge({ tag }) {
   return (
@@ -40,6 +42,7 @@ export default function WomanProfile() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 mb-12">
           {/* Foto */}
+         
           <div className="md:col-span-5 lg:col-span-4">
             <div className="aspect-[3/4] w-full rounded-xl overflow-hidden shadow-2xl bg-base-100 relative group border-4 border-base-content/10">
               <div
@@ -112,6 +115,10 @@ export default function WomanProfile() {
                   {woman.lifeStoryQuote}
                 </p>
               )}
+              <div className="flex gap-4">
+              <InterviewButton>Entrevista Completa</InterviewButton>
+              <AudioButton>Escutar Entrevista</AudioButton>
+              </div>
             </div>
           </section>
         )}

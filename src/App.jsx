@@ -6,6 +6,7 @@ import TeamPage from './pages/Team/TeamPage.jsx'
 import ContactPage from './pages/Contact/ContactPage.jsx'
 import Map from './pages/Map.jsx'
 import WomanProfilePage from './pages/WomanProfile/WomanProfilePage.jsx'
+import InterviewPage from './pages/InterviewPage/InterviewPage.jsx'
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
       <Route path="/contact" element={<ContactPage />} />
       <Route path="/map" element={<Map />} />
       <Route path="/women/:id" element={<WomanProfilePage />} />
+      <Route path="/women/:id/interview" element={<InterviewPage />} />
     </Routes>
   )
 }
